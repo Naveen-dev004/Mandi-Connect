@@ -1,0 +1,43 @@
+{
+  "name": "KisanSetu - Direct Farm to Retail",
+  "short_name": "KisanSetu",
+  "description": "Nipani AgroDirect - Connect farmers directly with retailers. Offline-first marketplace for rural India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#D4A853",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "hi",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "shopping", "productivity"],
+  "shortcuts": [
+    {
+      "name": "List Harvest",
+      "short_name": "List",
+      "description": "List your crop for sale",
+      "url": "/?view=farmer",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Marketplace",
+      "short_name": "Market",
+      "description": "Browse available crops",
+      "url": "/?view=marketplace",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
